@@ -20,7 +20,7 @@ streamlit run app.py
 | Résumé | `assets/` |
 | Home page sections (About, Skills, Experience, …) | `sections.py`, in the order set in `app_pages/home.py` |
 | Other pages | `app_pages/blog.py`, `app_pages/bucket_list.py` (navigation is in `app.py`) |
-| Site icon (tiger) | `assets/images/tiger.png`, plus `tiger-dark-mode.png` for dark mode |
+| Browser-tab icon (tiger) | `assets/images/tiger.png` |
 
 To add a post, create a new folder under `assets/content/posts/` with a `post.md` and a `meta.yaml`.
 To show a résumé download on the Contact page, add the PDF to `assets/` and set `resume:` in `assets/content/profile/profile.yaml`.
