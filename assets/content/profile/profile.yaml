@@ -52,13 +52,12 @@ experience:
   start: '2023-05-09'
   end: null
   description: |-
-    * Build and run real-time data pipelines with Confluent Kafka, Kafka Streams, Kafka Connect, and Oracle GoldenGate (CDC), including hundreds of Kafka Connect pipelines that fan data out from Kafka to destination systems.
-    * Cut the initial load of 400-million-record tables from 16 hours to 4 hours across an Oracle GoldenGate → Kafka → MongoDB pipeline through batch tuning, record partitioning, and parallel Replicat.
-    * Migrated about 40 Kafka Streams applications to Azure Container Apps with KEDA load-based autoscaling.
-    * Develop and operate an enterprise event platform (Spring Boot, Angular, Kafka Streams) that supports event-driven development for more than 15 teams.
-    * Provision infrastructure with Terraform and deliver it through Azure DevOps CI/CD, on a shared Terraform module reused across 12+ application repositories.
-    * Build monitoring and alerting with Prometheus, Grafana, and Azure Monitor, and serve in the on-call rotation for production streaming systems.
-    * Built a GitHub Copilot skills library adopted by the whole team (about 14 engineers), cutting user story and Jira ticket drafting from hours to minutes.
+    * Build and run real-time data pipelines with Confluent Kafka, Kafka Streams, Kafka Connect, and Oracle GoldenGate (CDC) that move data between databases and systems across the company.
+    * Develop and operate an enterprise event platform (Spring Boot, Angular, Kafka Streams) that teams use to publish and subscribe to events.
+    * Run Kafka Streams applications and Kafka Connect clusters on Azure Container Apps.
+    * Provision infrastructure with Terraform and deliver it through Azure DevOps CI/CD pipelines.
+    * Monitor the platforms with Prometheus, Grafana, and Azure Monitor, and take part in the on-call rotation for production streaming systems.
+    * Use GitHub Copilot and LLM tools in day-to-day engineering work.
 - title: Data Analyst - Intern
   company: The Bernard Group
   company_url: https://thebernardgroup.com/
@@ -66,9 +65,9 @@ experience:
   start: '2022-05-23'
   end: '2022-08-19'
   description: |-
-    * Built Tableau dashboards and Power BI reports that gave production and operations teams the visibility to make data-driven capacity, scheduling, and resource-allocation decisions.
-    * Automated recurring and ad-hoc KPI reporting with Python and SQL, reducing manual effort by 40% and improving data accuracy.
-    * Analyzed pricing strategy with statistical modeling to find revenue opportunities, and presented the findings to business leadership.
+    * Built Tableau dashboards and Power BI reports for the production and operations teams.
+    * Automated recurring and ad-hoc KPI reporting with Python and SQL.
+    * Analyzed pricing strategy with statistical modeling and presented the findings to business leadership.
     * Took part in an AWS Data Lab on data lake hydration using AWS Glue and S3.
     * Ran training sessions for business teams and wrote user documentation for the analytical tools.
 - title: Academic Advisor - Graduate Assistant
@@ -89,10 +88,10 @@ experience:
   start: '2020-11-15'
   end: '2021-05-15'
   description: |-
-    * Built a machine learning "Student Retention Model" (regression analysis, feature engineering) that identified the key factors behind attrition and informed a plan to save more than $200,000 for Nicholls State.
-    * Single-handedly built the whole pipeline, from data cleaning and transformation to deploying the model in a Shiny web app.
-    * Presented the results to university administration and student groups, making the statistical findings accessible to non-technical audiences.
-    * Wrote technical documentation and training materials so the team could keep using the tools.
+    * Built a machine learning "Student Retention Model" (regression analysis, feature engineering) to understand what drives student attrition.
+    * Worked on the whole pipeline, from data cleaning and transformation to deploying the model in a Shiny web app.
+    * Presented the results to university administration and student groups.
+    * Wrote technical documentation and training materials for the tools.
 - title: Master Tutor
   company: Tutorial and Academic Enhancement Center, Nicholls State University
   company_url: https://www.nicholls.edu/academic-services-center/tutorial-and-academic-enhancement-center/
@@ -100,8 +99,7 @@ experience:
   start: '2019-01-15'
   end: '2021-05-10'
   description: |-
-    * Certified CRLA Level 3 tutor with more than 280 hours of tutoring.
-    * Tutored courses including Statistics, Calculus, Accounting, Finance, and CIS.
+    * Tutored Statistics, Calculus, Accounting, Finance, and CIS as a CRLA Level 3 certified tutor.
     * Mentored new tutors as they settled into the role.
 accomplishments:
 - title: Confluent Certified Data Streaming Engineer
