@@ -1,0 +1,164 @@
+# All site content except blog posts lives here. Edit this file to update the site.
+# resume: set to a path under assets/ (e.g. assets/resume.pdf) to show a download button.
+name: Sandesh Sharma
+role: A Data Advocate
+bio: |-
+  Couples of year ago, I saw the immense capability of **analytics**. So, I decided to make people see the power of data in **decision making** which could be applied to any domain.
+
+  Personally, I am interested in solving **business and organizational** problem through the data-driven approaches. Pointing out as well as excluding **biases** on algorithmic decision making to promote ethics has always been my core value.
+
+  Currently, I am on route to develop my knowledge around the data infrastructure solutions and Software Development.
+
+  #### #NoRoomForAnyDiscrimination
+email: sandeshsharma499@gmail.com
+interests:
+- Data Infrastructure
+- Machine Learning
+- AI Ethics
+- Data Awareness
+- Business Data Science
+education:
+- degree: MSc Data Science ('23)
+  institution: Minnesota State University, Mankato
+- degree: BSc Computer Information System ('21)
+  institution: Nicholls State University
+social:
+- label: Twitter
+  url: https://twitter.com/sharmajee499
+- label: GitHub
+  url: https://github.com/sharmajee499
+- label: LinkedIn
+  url: https://www.linkedin.com/in/sharmajee499/
+skills:
+- Kafka
+- Oracle GoldenGate
+- Python
+- Machine Learning
+- Statistics
+- Business Analysis
+experience:
+- title: Data Integration Engineer
+  company: Fastenal
+  company_url: https://www.fastenal.com/
+  location: Winona, Minnesota
+  start: '2023-05-09'
+  end: null
+  description: |-
+    Responsibilities include:
+
+    * Data Integration Engineer specializing in Kafka and Oracle GoldenGate.
+    * Develops Kafka connectors, streams, and topics, ensuring efficient data flow.
+    * Provides expert support for MongoDB and drives data integration innovation.
+- title: Data Analyst - Intern
+  company: The Bernard Group
+  company_url: https://thebernardgroup.com/
+  location: Chanhassen, Minnesota
+  start: '2022-05-23'
+  end: '2022-08-19'
+  description: |-
+    Responsibilities include:
+
+    * Creating different dashboard to support production and printing teams using Tableau, AWS QuickSight and Google Data Studio.
+    *  Analyzed different reports for various department to optimize printing device time.
+    * Automated Ad-hock tasks using Python to save manual work.
+    * Participated in AWS Data Lab for data lake hydration using various tools like AWS Glue, S3 bucket.
+- title: Academic Advisor - Graduate Assistant
+  company: College of Business Student Center, Minnesota State University, Mankato
+  company_url: https://cob.mnsu.edu/studentcenter/
+  location: Mankato, Minnesota
+  start: '2021-08-23'
+  end: '2023-05-05'
+  description: |-
+    Responsibilities include:
+
+    * Assessing the students to their academic career/plans based on their interest, skills, and potential careers.
+    *  Reviewing the students test scores, transcript, and program pre-requisite to determine their eligibility for the respective classes.
+    * Providing guidance, mentorship, moral as well as emotional support to overcome academic hurdles.
+    * Representing the College of Business to the prospective students through admission events, and meetings.
+- title: Research Assistant
+  company: People Analytics Lab (PAL) @ Nicholls
+  company_url: https://cmcastille.netlify.app/project/the-people-analytics-lab/
+  location: Thibodaux, Louisiana
+  start: '2020-11-15'
+  end: '2021-05-15'
+  description: |-
+    Responsibilities include:
+
+    * Developed ‘Student Retention Model’ through which we  formulated plan to save more than  $200,000 for Nicholls State.
+    * Single-handed developed whole modeling prototype from cleaning to model deployment in Shiny Web App.
+    * Presented the outcome to respective administration and different student group for feedback and improvement.
+- title: Master Tutor
+  company: Tutorial and Academic Enhancement Center, Nicholls State University
+  company_url: https://www.nicholls.edu/academic-services-center/tutorial-and-academic-enhancement-center/
+  location: Thibodaux, Louisiana
+  start: '2019-01-15'
+  end: '2021-05-10'
+  description: |-
+    Responsibilities include:
+
+    * Certified CRLA-Level 3 tutor with more than 280 hours of experience.
+    * Tutored diverse courses like Statistics, Calculus, Accounting, Finance and CIS.
+    * Mentored new tutors for a better fit to the work environment.
+accomplishments:
+- title: Data Scientist with R
+  organization: DataCamp
+  organization_url: https://www.datacamp.com
+  start: '2020-04-01'
+  end: null
+  description: null
+  certificate_url: https://www.datacamp.com/statement-of-accomplishment/track/039839c84179f86b682722d549b1cbe8f0790f2c
+- title: Tableau Desktop Specialist
+  organization: Tableau
+  organization_url: https://www.tableau.com/
+  start: '2020-06-01'
+  end: null
+  description: null
+  certificate_url: https://www.youracclaim.com/earner/earned/badge/2ce130f3-6af3-435c-8bef-acc3fe2936e2
+- title: International Tutor Training Program Certification- Level 3
+  organization: College Reading and Learning Association (CRLA)
+  organization_url: https://www.crla.net/
+  start: '2020-05-01'
+  end: null
+  description: null
+  certificate_url: null
+- title: Business Analytics Competition, 2nd Position
+  organization: The O'Malley School of Business, Manhattan College
+  organization_url: https://manhattan.edu/academics/schools-and-departments/school-of-business/business-analytics-competition/index.php
+  start: '2021-01-29'
+  end: '2021-05-01'
+  description: Competing teams engage in the art and science of decision-making as well as practice their ability to draw business insight from a comprehensive analysis of relevant data.
+  certificate_url: null
+- title: Data Derby-Advance Group, 3rd Position
+  organization: Minnesota State IT Center of Excellence
+  organization_url: https://mnstateitcoe.org/
+  start: '2021-04-09'
+  end: '2022-03-20'
+  description: The Minnesota State IT Center of Excellence hosts the annual Data Derby Minnesota. This multidisciplinary competition is open to students at all Minnesota State institutions, which allows student teams to compete and present data-driven answers to defined problems and societal issues.
+  certificate_url: https://www.credly.com/badges/8ca7ddf9-6e0b-4f15-ba0f-fe0681d01e0b/public_url
+projects:
+- title: Telemarketing Success Prediction
+  summary: Predictive Model with Explanability and Decision-Support App For Telemarketing Sales.
+  link: https://github.com/sharmajee499/Telemarketing_Sales_Prediction
+  image: assets/projects/telemarketing_sales.jpg
+  date: '2022-09-10'
+- title: Image Classification with Transfer Learning
+  summary: Image classification of my and German Shepherd images using Convolution Neural Network (CNN) and Transfer Learning.
+  link: https://github.com/sharmajee499/Sandesh_OR_German_Shepherd
+  image: assets/projects/external-project.jpg
+  date: '2020-08-01'
+- title: Text Analytics With R
+  summary: Building a machine learning model that predicts which Tweets are about real disasters and which one’s aren’t.
+  link: https://github.com/sharmajee499/Text-Analytics-With-R
+  image: assets/projects/proj_txt.jpg
+  date: '2020-05-25'
+publications:
+- title: The Incremental Value of Controlling for Covert Insufficient Effort Responding
+  authors:
+  - Sandesh Sharma
+  - Dr. Christopher M Castille
+  - Dr. Ann-Marie R Castille
+  venue: Journal of Organizational Psychology
+  date: '2021-12-10'
+  abstract: Insufficient effort responding (IER) is a common concern of survey researchers especially those who collect data through crowdsourcing. Methods of controlling for IER may be overt (identifiable by respondents) or covert. This study examines the relative impact of controlling for covert IER when overt-IER methods are in the survey design. Using data from an experiment on performance feedback reactions where overt IER controls were in place, we examine the scale reliabilities and convergent and discriminant validity, both of which change negligibly by controlling for covert IER. Findings suggest controlling for covert IER lacks incremental value beyond controlling for overt IER.
+  url: https://www.proquest.com/scholarly-journals/incremental-value-controlling-covert-insufficient/docview/2603241866/se-2?accountid=12259
+resume: null
