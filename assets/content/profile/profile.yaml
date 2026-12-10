@@ -139,17 +139,17 @@ projects:
 - title: Telemarketing Success Prediction
   summary: Predictive Model with Explanability and Decision-Support App For Telemarketing Sales.
   link: https://github.com/sharmajee499/Telemarketing_Sales_Prediction
-  image: assets/projects/telemarketing_sales.jpg
+  image: assets/images/projects/telemarketing_sales.jpg
   date: '2022-09-10'
 - title: Image Classification with Transfer Learning
   summary: Image classification of my and German Shepherd images using Convolution Neural Network (CNN) and Transfer Learning.
   link: https://github.com/sharmajee499/Sandesh_OR_German_Shepherd
-  image: assets/projects/external-project.jpg
+  image: assets/images/projects/external-project.jpg
   date: '2020-08-01'
 - title: Text Analytics With R
   summary: Building a machine learning model that predicts which Tweets are about real disasters and which one’s aren’t.
   link: https://github.com/sharmajee499/Text-Analytics-With-R
-  image: assets/projects/proj_txt.jpg
+  image: assets/images/projects/proj_txt.jpg
   date: '2020-05-25'
 publications:
 - title: The Incremental Value of Controlling for Covert Insufficient Effort Responding

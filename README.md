@@ -16,7 +16,8 @@ streamlit run app.py
 | Bio, interests, education, skills, experience, accomplishments, projects, publications, social links | `assets/content/profile/profile.yaml` |
 | Blog posts | `assets/content/posts/<slug>/post.md` + `meta.yaml` (title, date, tags) + `images/` |
 | Bucket list | `assets/content/pages/bucket_list.md` |
-| Avatar, project images, résumé | `assets/` (top level and `assets/projects/`) |
+| Avatar and project images | `assets/images/` (project images in `assets/images/projects/`) |
+| Résumé | `assets/` |
 | Page layouts | `app_pages/*.py` (navigation is in `app.py`) |
 
 To add a post, create a new folder under `assets/content/posts/` with a `post.md` and a `meta.yaml`.

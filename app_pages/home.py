@@ -5,7 +5,7 @@ from lib import load_profile, social_buttons
 p = load_profile()
 
 left, right = st.columns([1, 2.4], vertical_alignment="center")
-left.image("assets/avatar.jpg", width="stretch", alt=f"Portrait of {p['name']}")
+left.image("assets/images/avatar.jpg", width="stretch", alt=f"Portrait of {p['name']}")
 with right:
     st.title(p["name"])
     st.subheader(p["role"])
