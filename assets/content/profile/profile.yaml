@@ -3,12 +3,13 @@
 name: Sandesh Sharma
 role: A Data Advocate
 bio: |-
-  A couple of years ago, I saw the immense capability of **analytics**, so I decided to help people see the power of data in **decision making**, which can be applied to any domain. Personally, I am interested in solving **business and organizational** problems through data-driven approaches. Pointing out and removing **biases** in algorithmic decision making to promote ethics has always been my core value. Currently, I am building my knowledge of data infrastructure solutions and software development.
+  A couple of years ago, I saw the immense capability of **analytics**, so I decided to help people see the power of data in **decision making**, which can be applied to any domain. Personally, I am interested in solving **business and organizational** problems through data-driven approaches. Pointing out and removing **biases** in algorithmic decision making to promote ethics has always been my core value. Today, I work as a Data Integration Engineer at Fastenal, building real-time data pipelines with Kafka and Oracle GoldenGate on Azure.
 
   #### #NoRoomForAnyDiscrimination
 email: sandeshsharma499@gmail.com
 interests:
 - Data Infrastructure
+- Real-Time Data Streaming
 - Machine Learning
 - AI Ethics
 - Data Awareness
@@ -27,31 +28,37 @@ social:
   url: https://www.linkedin.com/in/sharmajee499/
 # icon: any Material Symbols name, see https://fonts.google.com/icons
 skills:
-- name: Kafka
+- name: Kafka & streaming
   icon: account_tree
 - name: Oracle GoldenGate
   icon: database
-- name: Python
+- name: Python & SQL
   icon: code
-- name: Machine Learning
+- name: Azure
+  icon: cloud
+- name: Terraform & CI/CD
+  icon: deployed_code
+- name: Observability
+  icon: monitoring
+- name: Machine learning
   icon: smart_toy
 - name: Statistics
   icon: show_chart
-- name: Business Analysis
-  icon: business_center
 experience:
 - title: Data Integration Engineer
   company: Fastenal
   company_url: https://www.fastenal.com/
-  location: Winona, Minnesota
+  location: Burnsville, Minnesota
   start: '2023-05-09'
   end: null
   description: |-
-    Responsibilities include:
-
-    * Data Integration Engineer specializing in Kafka and Oracle GoldenGate.
-    * Develops Kafka connectors, streams, and topics, ensuring efficient data flow.
-    * Provides expert support for MongoDB and drives data integration innovation.
+    * Build and run real-time data pipelines with Confluent Kafka, Kafka Streams, Kafka Connect, and Oracle GoldenGate (CDC), including hundreds of Kafka Connect pipelines that fan data out from Kafka to destination systems.
+    * Cut the initial load of 400-million-record tables from 16 hours to 4 hours across an Oracle GoldenGate → Kafka → MongoDB pipeline through batch tuning, record partitioning, and parallel Replicat.
+    * Migrated about 40 Kafka Streams applications to Azure Container Apps with KEDA load-based autoscaling.
+    * Develop and operate an enterprise event platform (Spring Boot, Angular, Kafka Streams) that supports event-driven development for more than 15 teams.
+    * Provision infrastructure with Terraform and deliver it through Azure DevOps CI/CD, on a shared Terraform module reused across 12+ application repositories.
+    * Build monitoring and alerting with Prometheus, Grafana, and Azure Monitor, and serve in the on-call rotation for production streaming systems.
+    * Built a GitHub Copilot skills library adopted by the whole team (about 14 engineers), cutting user story and Jira ticket drafting from hours to minutes.
 - title: Data Analyst - Intern
   company: The Bernard Group
   company_url: https://thebernardgroup.com/
@@ -59,12 +66,11 @@ experience:
   start: '2022-05-23'
   end: '2022-08-19'
   description: |-
-    Responsibilities include:
-
-    * Creating different dashboard to support production and printing teams using Tableau, AWS QuickSight and Google Data Studio.
-    *  Analyzed different reports for various department to optimize printing device time.
-    * Automated Ad-hock tasks using Python to save manual work.
-    * Participated in AWS Data Lab for data lake hydration using various tools like AWS Glue, S3 bucket.
+    * Built Tableau dashboards and Power BI reports that gave production and operations teams the visibility to make data-driven capacity, scheduling, and resource-allocation decisions.
+    * Automated recurring and ad-hoc KPI reporting with Python and SQL, reducing manual effort by 40% and improving data accuracy.
+    * Analyzed pricing strategy with statistical modeling to find revenue opportunities, and presented the findings to business leadership.
+    * Took part in an AWS Data Lab on data lake hydration using AWS Glue and S3.
+    * Ran training sessions for business teams and wrote user documentation for the analytical tools.
 - title: Academic Advisor - Graduate Assistant
   company: College of Business Student Center, Minnesota State University, Mankato
   company_url: https://cob.mnsu.edu/studentcenter/
@@ -72,12 +78,10 @@ experience:
   start: '2021-08-23'
   end: '2023-05-05'
   description: |-
-    Responsibilities include:
-
-    * Assessing the students to their academic career/plans based on their interest, skills, and potential careers.
-    *  Reviewing the students test scores, transcript, and program pre-requisite to determine their eligibility for the respective classes.
-    * Providing guidance, mentorship, moral as well as emotional support to overcome academic hurdles.
-    * Representing the College of Business to the prospective students through admission events, and meetings.
+    * Advised students on their academic and career plans based on their interests, skills, and goals.
+    * Reviewed test scores, transcripts, and program prerequisites to determine students' eligibility for classes.
+    * Provided guidance, mentorship, and emotional support to help students overcome academic hurdles.
+    * Represented the College of Business to prospective students at admission events and meetings.
 - title: Research Assistant
   company: People Analytics Lab (PAL) @ Nicholls
   company_url: https://cmcastille.netlify.app/project/the-people-analytics-lab/
@@ -85,11 +89,10 @@ experience:
   start: '2020-11-15'
   end: '2021-05-15'
   description: |-
-    Responsibilities include:
-
-    * Developed ‘Student Retention Model’ through which we  formulated plan to save more than  $200,000 for Nicholls State.
-    * Single-handed developed whole modeling prototype from cleaning to model deployment in Shiny Web App.
-    * Presented the outcome to respective administration and different student group for feedback and improvement.
+    * Built a machine learning "Student Retention Model" (regression analysis, feature engineering) that identified the key factors behind attrition and informed a plan to save more than $200,000 for Nicholls State.
+    * Single-handedly built the whole pipeline, from data cleaning and transformation to deploying the model in a Shiny web app.
+    * Presented the results to university administration and student groups, making the statistical findings accessible to non-technical audiences.
+    * Wrote technical documentation and training materials so the team could keep using the tools.
 - title: Master Tutor
   company: Tutorial and Academic Enhancement Center, Nicholls State University
   company_url: https://www.nicholls.edu/academic-services-center/tutorial-and-academic-enhancement-center/
@@ -97,19 +100,38 @@ experience:
   start: '2019-01-15'
   end: '2021-05-10'
   description: |-
-    Responsibilities include:
-
-    * Certified CRLA-Level 3 tutor with more than 280 hours of experience.
-    * Tutored diverse courses like Statistics, Calculus, Accounting, Finance and CIS.
-    * Mentored new tutors for a better fit to the work environment.
+    * Certified CRLA Level 3 tutor with more than 280 hours of tutoring.
+    * Tutored courses including Statistics, Calculus, Accounting, Finance, and CIS.
+    * Mentored new tutors as they settled into the role.
 accomplishments:
-- title: Data Scientist with R
-  organization: DataCamp
-  organization_url: https://www.datacamp.com
-  start: '2020-04-01'
+- title: Confluent Certified Data Streaming Engineer
+  organization: Confluent
+  organization_url: https://www.confluent.io/certification/
+  start: null
   end: null
   description: null
-  certificate_url: https://www.datacamp.com/statement-of-accomplishment/track/039839c84179f86b682722d549b1cbe8f0790f2c
+  certificate_url: null
+- title: MinneMUDAC Data Analytics Competition, 4th Place (Graduate Division)
+  organization: MinneMUDAC
+  organization_url: null
+  start: '2023-03-01'
+  end: null
+  description: null
+  certificate_url: null
+- title: Data Derby - Advanced Group, 3rd Place
+  organization: Minnesota State IT Center of Excellence
+  organization_url: https://mnstateitcoe.org/
+  start: '2021-04-09'
+  end: '2022-03-20'
+  description: The Minnesota State IT Center of Excellence hosts the annual Data Derby Minnesota, a multidisciplinary competition where student teams from Minnesota State institutions present data-driven answers to defined problems and societal issues.
+  certificate_url: https://www.credly.com/badges/8ca7ddf9-6e0b-4f15-ba0f-fe0681d01e0b/public_url
+- title: Business Analytics Competition, 2nd Place
+  organization: The O'Malley School of Business, Manhattan College
+  organization_url: https://manhattan.edu/academics/schools-and-departments/school-of-business/business-analytics-competition/index.php
+  start: '2021-01-29'
+  end: '2021-05-01'
+  description: Competing teams practice the art and science of decision-making and draw business insight from a comprehensive analysis of relevant data.
+  certificate_url: null
 - title: Tableau Desktop Specialist
   organization: Tableau
   organization_url: https://www.tableau.com/
@@ -117,40 +139,36 @@ accomplishments:
   end: null
   description: null
   certificate_url: https://www.youracclaim.com/earner/earned/badge/2ce130f3-6af3-435c-8bef-acc3fe2936e2
-- title: International Tutor Training Program Certification- Level 3
+- title: International Tutor Training Program Certification - Level 3
   organization: College Reading and Learning Association (CRLA)
   organization_url: https://www.crla.net/
   start: '2020-05-01'
   end: null
   description: null
   certificate_url: null
-- title: Business Analytics Competition, 2nd Position
-  organization: The O'Malley School of Business, Manhattan College
-  organization_url: https://manhattan.edu/academics/schools-and-departments/school-of-business/business-analytics-competition/index.php
-  start: '2021-01-29'
-  end: '2021-05-01'
-  description: Competing teams engage in the art and science of decision-making as well as practice their ability to draw business insight from a comprehensive analysis of relevant data.
-  certificate_url: null
-- title: Data Derby-Advance Group, 3rd Position
-  organization: Minnesota State IT Center of Excellence
-  organization_url: https://mnstateitcoe.org/
-  start: '2021-04-09'
-  end: '2022-03-20'
-  description: The Minnesota State IT Center of Excellence hosts the annual Data Derby Minnesota. This multidisciplinary competition is open to students at all Minnesota State institutions, which allows student teams to compete and present data-driven answers to defined problems and societal issues.
-  certificate_url: https://www.credly.com/badges/8ca7ddf9-6e0b-4f15-ba0f-fe0681d01e0b/public_url
+- title: Data Scientist with R
+  organization: DataCamp
+  organization_url: https://www.datacamp.com
+  start: '2020-04-01'
+  end: null
+  description: null
+  certificate_url: https://www.datacamp.com/statement-of-accomplishment/track/039839c84179f86b682722d549b1cbe8f0790f2c
 projects:
+- title: Streaming RAG with Apache Flink
+  summary: A real-time retrieval-augmented generation (RAG) system that works on streaming data instead of batches. A Flink job turns Kafka messages into vector embeddings with Ollama, MongoDB serves as the vector store, and the whole stack runs in Docker Compose.
+  link: https://github.com/sharmajee499/StreamingRAG
 - title: Telemarketing Success Prediction
-  summary: Predictive Model with Explanability and Decision-Support App For Telemarketing Sales.
+  summary: A predictive model (LightGBM and XGBoost) for telemarketing campaigns, with explainable output in a Streamlit decision-support app. The related paper placed in the top 3 at CADSCOM 2022.
   link: https://github.com/sharmajee499/Telemarketing_Sales_Prediction
   image: assets/images/projects/telemarketing_sales.jpg
   date: '2022-09-10'
 - title: Image Classification with Transfer Learning
-  summary: Image classification of my and German Shepherd images using Convolution Neural Network (CNN) and Transfer Learning.
+  summary: Classifies photos of me and of German Shepherds using a convolutional neural network (CNN) and transfer learning.
   link: https://github.com/sharmajee499/Sandesh_OR_German_Shepherd
   image: assets/images/projects/external-project.jpg
   date: '2020-08-01'
 - title: Text Analytics With R
-  summary: Building a machine learning model that predicts which Tweets are about real disasters and which one’s aren’t.
+  summary: A machine learning model that predicts which tweets are about real disasters and which aren't.
   link: https://github.com/sharmajee499/Text-Analytics-With-R
   image: assets/images/projects/proj_txt.jpg
   date: '2020-05-25'

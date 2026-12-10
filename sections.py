@@ -33,7 +33,7 @@ def about(p: dict) -> None:
 
 def skills(p: dict) -> None:
     st.header("Skills", anchor="skills")
-    with st.grid(6, min_column_width=150):
+    with st.grid(4, min_column_width=150):
         for s in p["skills"]:
             with st.container(horizontal_alignment="center", gap="xsmall"):
                 st.markdown(f"# :green[:material/{s['icon']}:]", text_alignment="center", anchors=False)
@@ -55,8 +55,9 @@ def accomplishments(p: dict) -> None:
     for a in p["accomplishments"]:
         with st.container(border=True):
             st.markdown(f"**{a['title']}**")
-            period = fmt_date(a["start"]) + (f" – {fmt_date(a['end'])}" if a.get("end") else "")
-            st.markdown(f"[{a['organization']}]({a['organization_url']}) · :gray[{period}]")
+            org = f"[{a['organization']}]({a['organization_url']})" if a.get("organization_url") else a["organization"]
+            period = fmt_date(a.get("start")) + (f" – {fmt_date(a['end'])}" if a.get("end") else "")
+            st.markdown(f"{org} · :gray[{period}]" if period else org)
             if a.get("description"):
                 st.caption(a["description"])
             if a.get("certificate_url"):
