@@ -36,7 +36,7 @@ def skills(p: dict) -> None:
     with st.grid(6, min_column_width=150):
         for s in p["skills"]:
             with st.container(horizontal_alignment="center", gap="xsmall"):
-                st.markdown(f"# :blue[:material/{s['icon']}:]", text_alignment="center", anchors=False)
+                st.markdown(f"# :green[:material/{s['icon']}:]", text_alignment="center", anchors=False)
                 st.markdown(f"**{s['name']}**", text_alignment="center")
 
 

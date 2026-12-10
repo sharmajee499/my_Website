@@ -1,6 +1,5 @@
-# Editorial light/dark theme (adapted from Streamlit's warm-editorial template),
-# retinted to the site's original blue accent. Visitors can switch light/dark
-# in the app's settings menu.
+# Light/dark theme in the original Hugo site's colors and fonts. Visitors can
+# switch light/dark in the app's settings menu.
 
 [theme]
 # Fonts match the original Hugo site's "Rose" set: Lora headings, Roboto body, Cutive Mono code.
@@ -20,24 +19,29 @@ linkUnderline = false
 paddingTop = "1.5rem"
 paddingBottom = "3rem"
 
+# Colors follow the original Hugo site's "Forest" theme: green accent (#4CAF50) on
+# white and #F7F7F7. Links and buttons use a darker green from the same family
+# (#2E7D32), because #4CAF50 is too light for readable text on white.
 [theme.light]
-primaryColor = "#1565C0"
-linkColor = "#1565C0"
-backgroundColor = "#FBF9F4"
-secondaryBackgroundColor = "#F2EDE3"
-codeBackgroundColor = "#F2EDE3"
-textColor = "#1F1A14"
-borderColor = "#E5DDCF"
-codeTextColor = "#4A4036"
-grayColor = "#6B645B"
+primaryColor = "#2E7D32"
+linkColor = "#2E7D32"
+greenColor = "#43A047"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F7F7"
+codeBackgroundColor = "#F7F7F7"
+textColor = "#212121"
+borderColor = "#E0E0E0"
+codeTextColor = "#1B5E20"
+grayColor = "#616161"
 
 [theme.dark]
-primaryColor = "#1976D2"
-linkColor = "#90CAF9"
-backgroundColor = "#15130F"
-secondaryBackgroundColor = "#211D18"
-codeBackgroundColor = "#211D18"
-textColor = "#EEE8DE"
-borderColor = "#342E26"
-codeTextColor = "#D6CDBF"
-grayColor = "#A39A8F"
+primaryColor = "#2E7D32"
+linkColor = "#81C784"
+greenColor = "#66BB6A"
+backgroundColor = "#181818"
+secondaryBackgroundColor = "#222222"
+codeBackgroundColor = "#222222"
+textColor = "#E8E8E8"
+borderColor = "#333333"
+codeTextColor = "#A5D6A7"
+grayColor = "#9E9E9E"

@@ -40,7 +40,7 @@ def background_image(key: str, image: str = "assets/images/background.jpg") -> N
     to that container's .st-key-<key> class. A translucent wash in the page's own
     background color keeps text readable in both light and dark mode.
     """
-    wash = "rgba(21, 19, 15, 0.85)" if st.context.theme.type == "dark" else "rgba(251, 249, 244, 0.87)"
+    wash = "rgba(24, 24, 24, 0.85)" if st.context.theme.type == "dark" else "rgba(255, 255, 255, 0.87)"
     st.html(
         f"""<style>
 .st-key-{key} {{
