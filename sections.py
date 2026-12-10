@@ -11,12 +11,12 @@ def about(p: dict) -> None:
     # Like the original site, the About section sits on the mountain background photo.
     background_image("about")
     with st.container(key="about"):
-        left, right = st.columns([1, 2.4], vertical_alignment="center")
-        left.image("assets/images/avatar.jpg", width="stretch", alt=f"Portrait of {p['name']}")
-        with right:
-            st.title(p["name"], anchor="about")
-            st.subheader(p["role"], anchor=False)
-            social_buttons(p)
+        with st.container(horizontal=True, vertical_alignment="center", gap="large"):
+            st.image("assets/images/avatar.jpg", width=260, alt=f"Portrait of {p['name']}")
+            with st.container():
+                st.title(p["name"], anchor="about")
+                st.subheader(p["role"], anchor=False)
+                social_buttons(p)
 
         st.header("Biography", icon=":material/history_edu:", anchor=False)
         st.markdown(p["bio"])
@@ -33,7 +33,7 @@ def about(p: dict) -> None:
 
 def skills(p: dict) -> None:
     st.header("Skills", anchor="skills")
-    with st.grid(3, min_column_width=150):
+    with st.grid(6, min_column_width=150):
         for s in p["skills"]:
             with st.container(horizontal_alignment="center", gap="xsmall"):
                 st.markdown(f"# :blue[:material/{s['icon']}:]", text_alignment="center", anchors=False)
@@ -67,7 +67,7 @@ def recent_posts() -> None:
     st.header("Recent posts", anchor="posts")
     for post in load_posts()[:RECENT_POSTS]:
         with st.container(border=True):
-            img_col, text_col = st.columns([1, 3], vertical_alignment="center")
+            img_col, text_col = st.columns([1, 5], vertical_alignment="center")
             if post.get("featured"):
                 img_col.image(str(ROOT / "assets/content/posts" / post["slug"] / post["featured"]), width="stretch", alt="")
             text_col.subheader(post["title"], anchor=False)
@@ -81,9 +81,9 @@ def recent_posts() -> None:
 
 def projects(p: dict) -> None:
     st.header("Projects", anchor="projects")
-    cols = st.columns(2)
-    for i, proj in enumerate(p["projects"]):
-        with cols[i % 2].container(border=True, height="stretch"):
+    grid = st.grid(3, min_column_width=280, border=True)
+    for proj in p["projects"]:
+        with grid.cell():
             if proj.get("image"):
                 # Thumbnail only; the title below names the project.
                 st.image(proj["image"], width="stretch", alt="")

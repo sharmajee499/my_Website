@@ -12,9 +12,20 @@ POSTS_DIR = ROOT / "assets" / "content" / "posts"
 IMAGE_RE = re.compile(r"!\[([^\]]*)\]\(([^)\s]+)\)")
 
 
-@st.cache_data
+PROFILE_FILE = ROOT / "assets" / "content" / "profile" / "profile.yaml"
+
+# The cached loaders below take the files' modification times as an argument (not
+# underscore-prefixed, so they are part of the cache key). An
+# edit to profile.yaml or a post then shows up on the next rerun instead of staying cached.
+
+
 def load_profile() -> dict:
-    return yaml.safe_load((ROOT / "assets" / "content" / "profile" / "profile.yaml").read_text(encoding="utf-8"))
+    return _load_profile(PROFILE_FILE.stat().st_mtime)
+
+
+@st.cache_data
+def _load_profile(mtime: float) -> dict:
+    return yaml.safe_load(PROFILE_FILE.read_text(encoding="utf-8"))
 
 
 @st.cache_data
@@ -47,8 +58,13 @@ def background_image(key: str, image: str = "assets/images/background.jpg") -> N
     )
 
 
-@st.cache_data
 def load_posts() -> list[dict]:
+    stamp = max((f.stat().st_mtime for f in POSTS_DIR.glob("*/meta.yaml")), default=0.0)
+    return _load_posts(stamp, len(list(POSTS_DIR.iterdir())))
+
+
+@st.cache_data
+def _load_posts(stamp: float, count: int) -> list[dict]:
     posts = []
     for d in POSTS_DIR.iterdir():
         meta_file = d / "meta.yaml"
@@ -61,8 +77,12 @@ def load_posts() -> list[dict]:
     return sorted(posts, key=lambda p: p.get("date") or "", reverse=True)
 
 
-@st.cache_data
 def read_post(slug: str) -> str:
+    return _read_post(slug, (POSTS_DIR / slug / "post.md").stat().st_mtime)
+
+
+@st.cache_data
+def _read_post(slug: str, mtime: float) -> str:
     return (POSTS_DIR / slug / "post.md").read_text(encoding="utf-8")
 
 
