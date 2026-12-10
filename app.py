@@ -1,27 +1,18 @@
 import streamlit as st
 
 # No global page_title: each st.Page title below becomes its own browser-tab title.
-st.set_page_config(page_icon=":material/insights:", layout="centered")
+# The tiger is the site icon, as on the original Hugo site: browser tab and top-left logo.
+st.set_page_config(page_icon="assets/images/tiger.png", layout="centered")
+tiger = "assets/images/tiger-dark-mode.png" if st.context.theme.type == "dark" else "assets/images/tiger.png"
+st.logo(tiger, icon_image=tiger)
 
 pages = [
     st.Page(
         "app_pages/home.py",
-        title="About",
-        icon=":material/person:",
+        title="Home",
+        icon=":material/home:",
         default=True,
-        help="Who I am: biography, interests, education, and skills.",
-    ),
-    st.Page(
-        "app_pages/experience.py",
-        title="Experience",
-        icon=":material/work:",
-        help="Work history and accomplishments, with links to certificates.",
-    ),
-    st.Page(
-        "app_pages/projects.py",
-        title="Projects",
-        icon=":material/code:",
-        help="Selected data projects, each with a link to its source on GitHub.",
+        help="About, skills, experience, recent posts, projects, publications, and contact, on one page.",
     ),
     st.Page(
         "app_pages/blog.py",
@@ -31,22 +22,10 @@ pages = [
         help="Posts on statistics and machine learning. Search by title.",
     ),
     st.Page(
-        "app_pages/publications.py",
-        title="Publications",
-        icon=":material/menu_book:",
-        help="Published papers with abstracts and links to the full text.",
-    ),
-    st.Page(
         "app_pages/bucket_list.py",
         title="Bucket list",
         icon=":material/checklist:",
         help="Things I want to do someday, and the ones already done.",
-    ),
-    st.Page(
-        "app_pages/contact.py",
-        title="Contact",
-        icon=":material/mail:",
-        help="Email and social links for getting in touch.",
     ),
 ]
 

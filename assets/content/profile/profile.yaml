@@ -29,13 +29,20 @@ social:
   url: https://github.com/sharmajee499
 - label: LinkedIn
   url: https://www.linkedin.com/in/sharmajee499/
+# icon: any Material Symbols name, see https://fonts.google.com/icons
 skills:
-- Kafka
-- Oracle GoldenGate
-- Python
-- Machine Learning
-- Statistics
-- Business Analysis
+- name: Kafka
+  icon: account_tree
+- name: Oracle GoldenGate
+  icon: database
+- name: Python
+  icon: code
+- name: Machine Learning
+  icon: smart_toy
+- name: Statistics
+  icon: show_chart
+- name: Business Analysis
+  icon: business_center
 experience:
 - title: Data Integration Engineer
   company: Fastenal
