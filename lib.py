@@ -1,4 +1,5 @@
 """Shared helpers: load site data and render Markdown that contains local images."""
+import base64
 import re
 from datetime import date, datetime
 from pathlib import Path
@@ -14,6 +15,36 @@ IMAGE_RE = re.compile(r"!\[([^\]]*)\]\(([^)\s]+)\)")
 @st.cache_data
 def load_profile() -> dict:
     return yaml.safe_load((ROOT / "assets" / "content" / "profile" / "profile.yaml").read_text(encoding="utf-8"))
+
+
+@st.cache_data
+def _image_data_uri(path: str) -> str:
+    return "data:image/jpeg;base64," + base64.b64encode((ROOT / path).read_bytes()).decode()
+
+
+def background_image(key: str, image: str = "assets/images/background.jpg") -> None:
+    """Put a background photo behind the container created with st.container(key=key).
+
+    Theme config has no background-image option, so this is a small CSS rule scoped
+    to that container's .st-key-<key> class. A translucent wash in the page's own
+    background color keeps text readable in both light and dark mode.
+    """
+    wash = "rgba(21, 19, 15, 0.85)" if st.context.theme.type == "dark" else "rgba(251, 249, 244, 0.87)"
+    st.html(
+        f"""<style>
+.st-key-{key} {{
+  background-image: linear-gradient({wash}, {wash}), url("{_image_data_uri(image)}");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  border-radius: 1rem;
+  padding: 1.75rem;
+}}
+@media (max-width: 640px), (hover: none) {{
+  .st-key-{key} {{ background-attachment: scroll; padding: 1.25rem; }}
+}}
+</style>"""
+    )
 
 
 @st.cache_data
