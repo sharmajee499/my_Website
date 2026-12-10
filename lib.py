@@ -13,7 +13,7 @@ IMAGE_RE = re.compile(r"!\[([^\]]*)\]\(([^)\s]+)\)")
 
 @st.cache_data
 def load_profile() -> dict:
-    return yaml.safe_load((ROOT / "assets" / "data" / "profile.yaml").read_text(encoding="utf-8"))
+    return yaml.safe_load((ROOT / "assets" / "content" / "profile" / "profile.yaml").read_text(encoding="utf-8"))
 
 
 @st.cache_data
