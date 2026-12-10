@@ -7,13 +7,13 @@ import streamlit as st
 import yaml
 
 ROOT = Path(__file__).parent
-POSTS_DIR = ROOT / "content" / "posts"
+POSTS_DIR = ROOT / "assets" / "content" / "posts"
 IMAGE_RE = re.compile(r"!\[([^\]]*)\]\(([^)\s]+)\)")
 
 
 @st.cache_data
 def load_profile() -> dict:
-    return yaml.safe_load((ROOT / "data" / "profile.yaml").read_text(encoding="utf-8"))
+    return yaml.safe_load((ROOT / "assets" / "data" / "profile.yaml").read_text(encoding="utf-8"))
 
 
 @st.cache_data
