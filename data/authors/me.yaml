@@ -1,0 +1,161 @@
+# Profile shown on the home page: bio, education, experience, accomplishments, links.
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Sandesh Sharma
+  given: Sandesh
+  family: Sharma
+role: A Data Advocate
+bio: 'A couple of years ago, I saw the immense capability of **analytics**, so I decided to help people see the power of data in **decision making**, which can be applied to any domain. Personally, I am interested in solving **business and organizational** problems through data-driven approaches. Pointing out and removing **biases** in algorithmic decision making to promote ethics has always been my core value. Today, I work as a Data Integration Engineer at Fastenal, building real-time data pipelines with Kafka and Oracle GoldenGate on Azure.
+
+
+  **#NoRoomForAnyDiscrimination**
+
+  '
+affiliations:
+- name: Fastenal
+  url: https://www.fastenal.com/
+links:
+- icon: hero/at-symbol
+  url: mailto:sandeshsharma499@gmail.com
+  label: E-mail Me
+- icon: brands/x
+  url: https://twitter.com/sharmajee499
+  label: Twitter
+- icon: brands/github
+  url: https://github.com/sharmajee499
+  label: GitHub
+- icon: brands/linkedin
+  url: https://www.linkedin.com/in/sharmajee499/
+  label: LinkedIn
+interests:
+- Data Infrastructure
+- Real-Time Data Streaming
+- Machine Learning
+- AI Ethics
+- Data Awareness
+- Business Data Science
+education:
+- degree: MSc Data Science
+  institution: Minnesota State University, Mankato
+  end: '2023-05-01'
+- degree: BSc Computer Information System
+  institution: Nicholls State University
+  end: '2021-05-01'
+experience:
+- role: Data Integration Engineer
+  org: Fastenal
+  url: https://www.fastenal.com/
+  location: Burnsville, Minnesota
+  start: '2023-05-09'
+  summary: '* Build and run real-time data pipelines with Confluent Kafka, Kafka Streams, Kafka Connect, and Oracle GoldenGate (CDC) that move data between databases and systems across the company.
+
+    * Develop and operate an enterprise event platform (Spring Boot, Angular, Kafka Streams) that teams use to publish and subscribe to events.
+
+    * Run Kafka Streams applications and Kafka Connect clusters on Azure Container Apps.
+
+    * Provision infrastructure with Terraform and deliver it through Azure DevOps CI/CD pipelines.
+
+    * Monitor the platforms with Prometheus, Grafana, and Azure Monitor, and take part in the on-call rotation for production streaming systems.
+
+    * Use GitHub Copilot and LLM tools in day-to-day engineering work.
+
+    '
+- role: Data Analyst - Intern
+  org: The Bernard Group
+  url: https://thebernardgroup.com/
+  location: Chanhassen, Minnesota
+  start: '2022-05-23'
+  end: '2022-08-19'
+  summary: '* Built Tableau dashboards and Power BI reports for the production and operations teams.
+
+    * Automated recurring and ad-hoc KPI reporting with Python and SQL.
+
+    * Analyzed pricing strategy with statistical modeling and presented the findings to business leadership.
+
+    * Took part in an AWS Data Lab on data lake hydration using AWS Glue and S3.
+
+    * Ran training sessions for business teams and wrote user documentation for the analytical tools.
+
+    '
+- role: Academic Advisor - Graduate Assistant
+  org: College of Business Student Center, Minnesota State University, Mankato
+  url: https://cob.mnsu.edu/studentcenter/
+  location: Mankato, Minnesota
+  start: '2021-08-23'
+  end: '2023-05-05'
+  summary: '* Advised students on their academic and career plans based on their interests, skills, and goals.
+
+    * Reviewed test scores, transcripts, and program prerequisites to determine students'' eligibility for classes.
+
+    * Provided guidance, mentorship, and emotional support to help students overcome academic hurdles.
+
+    * Represented the College of Business to prospective students at admission events and meetings.
+
+    '
+- role: Research Assistant
+  org: People Analytics Lab (PAL) @ Nicholls
+  location: Thibodaux, Louisiana
+  start: '2020-11-15'
+  end: '2021-05-15'
+  summary: '* Built a machine learning "Student Retention Model" (regression analysis, feature engineering) to understand what drives student attrition.
+
+    * Worked on the whole pipeline, from data cleaning and transformation to deploying the model in a Shiny web app.
+
+    * Presented the results to university administration and student groups.
+
+    * Wrote technical documentation and training materials for the tools.
+
+    '
+- role: Master Tutor
+  org: Tutorial and Academic Enhancement Center, Nicholls State University
+  url: https://www.nicholls.edu/academic-services-center/tutorial-and-academic-enhancement-center/
+  location: Thibodaux, Louisiana
+  start: '2019-01-15'
+  end: '2021-05-10'
+  summary: '* Tutored Statistics, Calculus, Accounting, Finance, and CIS as a CRLA Level 3 certified tutor.
+
+    * Mentored new tutors as they settled into the role.
+
+    '
+awards:
+- title: Confluent Certified Data Streaming Engineer
+  awarder: Confluent
+  url: https://www.confluent.io/certification/
+  date: Certified  # no date on record; shown as-is
+  icon: hero/check-badge
+- title: MinneMUDAC Data Analytics Competition, 4th Place (Graduate Division)
+  awarder: MinneMUDAC
+  date: '2023-03-01'
+  icon: hero/trophy
+- title: Data Derby - Advanced Group, 3rd Place
+  awarder: Minnesota State IT Center of Excellence
+  url: https://mnstateitcoe.org/
+  date: '2021-04-09'
+  summary: The Minnesota State IT Center of Excellence hosts the annual Data Derby Minnesota, a multidisciplinary competition where student teams from Minnesota State institutions present data-driven answers to defined problems and societal issues.
+  certificate_url: https://www.credly.com/badges/8ca7ddf9-6e0b-4f15-ba0f-fe0681d01e0b/public_url
+  icon: hero/trophy
+- title: Business Analytics Competition, 2nd Place
+  awarder: The O'Malley School of Business, Manhattan College
+  url: https://manhattan.edu/academics/schools-and-departments/school-of-business/business-analytics-competition/index.php
+  date: '2021-01-29'
+  summary: Competing teams practice the art and science of decision-making and draw business insight from a comprehensive analysis of relevant data.
+  icon: hero/trophy
+- title: Tableau Desktop Specialist
+  awarder: Tableau
+  url: https://www.tableau.com/
+  date: '2020-06-01'
+  certificate_url: https://www.youracclaim.com/earner/earned/badge/2ce130f3-6af3-435c-8bef-acc3fe2936e2
+  icon: hero/check-badge
+- title: International Tutor Training Program Certification - Level 3
+  awarder: College Reading and Learning Association (CRLA)
+  url: https://www.crla.net/
+  date: '2020-05-01'
+  icon: hero/check-badge
+- title: Data Scientist with R
+  awarder: DataCamp
+  url: https://www.datacamp.com
+  date: '2020-04-01'
+  certificate_url: https://www.datacamp.com/statement-of-accomplishment/track/039839c84179f86b682722d549b1cbe8f0790f2c
+  icon: hero/check-badge

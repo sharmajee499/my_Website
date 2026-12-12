@@ -1,0 +1,22 @@
+/* Soften the background photo behind the About section so text stays readable,
+   like the original site's About section. The photo is drawn by Hugo Blox in
+   .home-section-bg; the wash sits between it and the content. */
+#about > .home-section-bg {
+  z-index: -2;
+}
+#about::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgb(255 255 255 / 0.82);
+}
+.dark #about::before {
+  background: rgb(17 24 39 / 0.85);
+}
+
+/* Education is already shown in the About section; the Experience block lists
+   it again after the jobs, so hide that second copy. */
+#experience .flex.flex-col.gap-16 > div:last-child {
+  display: none;
+}
