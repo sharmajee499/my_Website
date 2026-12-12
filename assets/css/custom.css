@@ -56,11 +56,14 @@
   border-top-color: rgb(255 255 255 / 0.08);
 }
 
-/* Section titles: same size everywhere, a little smaller */
+/* Section titles: same font, size and weight everywhere (24px Lora, as h2
+   in the Streamlit app). Some blocks use an <h2>, others a plain <div>. */
 .hbb-section h2,
-#accomplishments .max-w-prose > div:first-child {
-  font-size: 1.75rem;
-  letter-spacing: -0.02em;
+.hbb-section .max-w-prose > div.mb-6.text-3xl:first-child {
+  font-family: var(--hb-font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0;
 }
 
 /* Accomplishments: masonry-style columns of cards instead of one narrow
@@ -145,4 +148,76 @@
 /* Skills on phones: two columns instead of one long list */
 @media (max-width: 767px) {
   #skills .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   Type scale from the Streamlit app (.streamlit/config.toml):
+   15px body, 13px code, headings 36/24/19/16/14/12px, all at weight 600.
+   ────────────────────────────────────────────────────────────────────────── */
+body,
+.prose,
+.prose-lg {
+  font-size: 15px;
+}
+h1, h2, h3, h4, h5, h6,
+.font-heading {
+  font-weight: 600;
+}
+.prose h1 { font-size: 36px; }
+.prose h2 { font-size: 24px; }
+.prose h3 { font-size: 19px; }
+.prose h4 { font-size: 16px; }
+.prose h5 { font-size: 14px; }
+.prose h6 { font-size: 12px; }
+article h1, main > h1, #about h1 {
+  font-size: 36px;
+}
+code, pre, kbd, samp {
+  font-size: 13px;
+}
+
+/* Education: a compact two-line list instead of large gradient cards */
+#about .grid:has(> .group.rounded-xl) {
+  gap: 0.75rem 2rem;
+}
+#about .grid > .group.rounded-xl {
+  background: none;
+  box-shadow: none;
+  border: 0;
+  border-left: 2px solid var(--color-primary-500, #4caf50);
+  border-radius: 0;
+  padding: 0.125rem 0 0.125rem 0.875rem;
+  backdrop-filter: none;
+}
+#about .grid > .group.rounded-xl .flex.gap-4 > div:first-child {
+  display: none; /* the cap icon is already in the section heading */
+}
+#about .grid > .group.rounded-xl p.text-xl {
+  font-size: 15px;
+  font-weight: 600;
+}
+#about .grid > .group.rounded-xl p.text-base {
+  font-size: 14px;
+  color: rgb(107 114 128);
+}
+.dark #about .grid > .group.rounded-xl p.text-base {
+  color: rgb(156 163 175);
+}
+
+/* About sub-headings (Biography, Education, Interests): 19px, as h3 in the
+   Streamlit app, with smaller icon badges */
+#about .md\:col-span-8 h2,
+#about .md\:col-span-8 h3 {
+  font-size: 19px;
+}
+#about .md\:col-span-8 .flex.items-center.gap-4 > div:first-child {
+  width: 2rem;
+  height: 2rem;
+}
+#about .md\:col-span-8 .flex.items-center.gap-4 > div:first-child svg {
+  width: 1rem;
+  height: 1rem;
+}
+#about .md\:col-span-8 .flex.items-center.gap-4 {
+  gap: 0.625rem;
 }

@@ -60,7 +60,7 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   typography:
     # Theme pack: name from data/fonts/
-    pack: "modern" # Inter for headings and body, JetBrains Mono for code
+    pack: "rose" # data/fonts/rose.yaml: Lora headings, Roboto body, Cutive Mono code
 
   # ────────────────────────────────────────────────────────────────────────────
   # LAYOUT
