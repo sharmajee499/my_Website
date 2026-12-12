@@ -46,7 +46,8 @@ def experience(p: dict) -> None:
         with st.container(border=True):
             st.subheader(job["title"], anchor=False)
             period = f"{fmt_date(job['start'])} – {fmt_date(job['end']) or 'Present'}"
-            st.markdown(f"[{job['company']}]({job['company_url']})  \n:gray[{period} · {job['location']}]")
+            company = f"[{job['company']}]({job['company_url']})" if job.get("company_url") else job["company"]
+            st.markdown(f"{company}  \n:gray[{period} · {job['location']}]")
             st.markdown(job["description"])
 
 
