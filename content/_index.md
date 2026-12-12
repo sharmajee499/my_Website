@@ -14,11 +14,6 @@ sections:
       education: Education
       interests: Interests
   design:
-    background:
-      image:
-        filename: background.jpg
-        size: cover
-        position: center
     name:
       size: md
     avatar:
@@ -91,7 +86,7 @@ sections:
       - projects
   design:
     view: article-grid
-    columns: 3
+    columns: 4
     fill_image: false
     show_date: false
     show_read_time: false

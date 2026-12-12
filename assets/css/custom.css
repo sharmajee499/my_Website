@@ -1,22 +1,148 @@
-/* Soften the background photo behind the About section so text stays readable,
-   like the original site's About section. The photo is drawn by Hugo Blox in
-   .home-section-bg; the wash sits between it and the content. */
-#about > .home-section-bg {
-  z-index: -2;
+/* ──────────────────────────────────────────────────────────────────────────
+   Wide, minimal layout
+   Hugo Blox caps most sections at narrow widths (Experience 56rem,
+   Accomplishments ~36rem, Publications and Contact 48rem) and pads them
+   heavily. These rules give every section the same wide column and tighter
+   vertical rhythm. Plain (unlayered) CSS wins over Tailwind's utility layer.
+   ────────────────────────────────────────────────────────────────────────── */
+:root {
+  --site-width: 72rem; /* 1152px: one content width for the whole page */
 }
-#about::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: rgb(255 255 255 / 0.82);
+
+/* One shared content width */
+#about .max-w-7xl,
+#skills .max-w-7xl,
+#experience .max-w-4xl,
+#accomplishments .max-w-prose,
+#posts .max-w-screen-lg,
+#projects .max-w-screen-lg,
+#publications .max-w-3xl,
+#contact .max-w-7xl,
+#contact .max-w-3xl {
+  max-width: var(--site-width);
 }
-.dark #about::before {
-  background: rgb(17 24 39 / 0.85);
+#posts .max-w-screen-lg,
+#projects .max-w-screen-lg {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Tighter vertical rhythm inside sections */
+#about .resume-biography {
+  padding-top: 1rem;
+  padding-bottom: 0;
+}
+#skills .mb-12 {
+  margin-bottom: 2rem;
+}
+#posts .max-w-screen-lg,
+#projects .max-w-screen-lg {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+#publications .mt-16 {
+  margin-top: 1.5rem;
+}
+#contact .max-w-7xl {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* Thin dividers between sections instead of large empty gaps */
+.hbb-section + .hbb-section {
+  border-top: 1px solid rgb(0 0 0 / 0.06);
+}
+.dark .hbb-section + .hbb-section {
+  border-top-color: rgb(255 255 255 / 0.08);
+}
+
+/* Section titles: same size everywhere, a little smaller */
+.hbb-section h2,
+#accomplishments .max-w-prose > div:first-child {
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+}
+
+/* Accomplishments: masonry-style columns of cards instead of one narrow
+   column, so short cards don't stretch to match tall ones */
+#accomplishments .max-w-prose > .w-full.flex-col {
+  display: block;
+  columns: 20rem 3;
+  column-gap: 1rem;
+}
+#accomplishments .max-w-prose > .w-full.flex-col > div {
+  box-shadow: none;
+  break-inside: avoid;
+  margin-bottom: 1rem;
+}
+
+/* Flatter cards: borders, no heavy shadows */
+#experience .shadow-sm,
+#experience .shadow,
+#posts .shadow-lg,
+#projects .shadow-lg,
+#posts .shadow-md,
+#projects .shadow-md {
+  box-shadow: none;
 }
 
 /* Education is already shown in the About section; the Experience block lists
    it again after the jobs, so hide that second copy. */
 #experience .flex.flex-col.gap-16 > div:last-child {
   display: none;
+}
+
+/* About: narrower profile column, wider text column, smaller name */
+@media (min-width: 768px) {
+  #about .md\:col-span-4 { grid-column: span 3 / span 3; }
+  #about .md\:col-span-8 { grid-column: span 9 / span 9; }
+}
+#about h1 {
+  font-size: 2.25rem;
+}
+#about .space-y-3 > p.text-2xl {
+  font-size: 1.25rem;
+}
+#about .md\:col-span-8 .mb-8 { margin-bottom: 1rem; }
+#about .md\:col-span-8 .mb-12 { margin-bottom: 2rem; }
+#about .md\:col-span-8 .mb-16 { margin-bottom: 2rem; }
+
+/* Skills: a compact 4-column list with the icon beside the name */
+#skills .features-block-container > div {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+#skills .grid {
+  gap: 1rem 2rem;
+}
+@media (min-width: 1024px) {
+  #skills .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+#skills .grid > div {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+#skills .grid > div > div:first-child {
+  margin-bottom: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex-shrink: 0;
+}
+#skills .grid h3 {
+  margin-bottom: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+#skills .grid p:empty { display: none; }
+
+/* Accomplishment cards: smaller titles so the grid stays even */
+#accomplishments h5 {
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+
+/* Skills on phones: two columns instead of one long list */
+@media (max-width: 767px) {
+  #skills .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
