@@ -1,10 +1,7 @@
 # Keeps the Streamlit Community Cloud app awake. Community Cloud puts an app to
 # sleep after 12 hours without traffic, so this opens the app in a headless
 # browser on a schedule and clicks the wake-up button if the app is asleep.
-#
-# Setup: in the repository, go to Settings > Secrets and variables > Actions >
-# Variables, and add STREAMLIT_APP_URL with the app's address, for example
-# https://sharmajee499.streamlit.app
+# The app's address is set in .github/scripts/keep_alive.py.
 name: Keep Streamlit app awake
 
 on:
@@ -35,6 +32,4 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: Visit the app
-        env:
-          APP_URL: ${{ vars.STREAMLIT_APP_URL }}
         run: python .github/scripts/keep_alive.py

@@ -1,29 +1,23 @@
 """Open the Streamlit app in a headless browser so Community Cloud counts it as traffic.
 
 If the app is asleep, click the "Yes, get this app back up!" button and wait for it to load.
-Reads the app's address from the APP_URL environment variable.
 """
-import os
 import re
 import sys
 
 from playwright.sync_api import TimeoutError as PlaywrightTimeout
 from playwright.sync_api import sync_playwright
 
+APP_URL = "https://sharmajee499.streamlit.app/"
 WAKE_BUTTON = re.compile(r"get this app back up", re.IGNORECASE)
 
 
 def main() -> int:
-    url = os.environ.get("APP_URL", "").strip()
-    if not url:
-        print("APP_URL is not set. Add a STREAMLIT_APP_URL repository variable.", file=sys.stderr)
-        return 1
-
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page()
-        print(f"Opening {url}")
-        page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+        print(f"Opening {APP_URL}")
+        page.goto(APP_URL, wait_until="domcontentloaded", timeout=60_000)
 
         wake = page.get_by_role("button", name=WAKE_BUTTON)
         try:
