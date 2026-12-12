@@ -1,0 +1,44 @@
+# Same colors as the Streamlit app (.streamlit/config.toml on master): the
+# "Forest" green accent on white / #F7F7F7 in light mode, and on #181818 /
+# #222222 in dark mode. Link and button greens are pinned in
+# assets/css/custom.css, because the theme engine derives them from the
+# primary color.
+hugoblox:
+  meta:
+    format: "hugoblox-theme@1"
+    name: "Streamlit Forest"
+    vendor: "custom"
+    version: "1.0.0"
+    license: "MIT"
+
+  type: "dual"
+
+  light:
+    colors:
+      primary: "#4CAF50"
+      secondary: "#43A047"
+      neutral: "neutral"
+    surfaces:
+      background: "#FFFFFF"
+      foreground: "#212121"
+      header:
+        background: "#F7F7F7"
+        foreground: "#212121"
+      footer:
+        background: "#F7F7F7"
+        foreground: "#616161"
+
+  dark:
+    colors:
+      primary: "#4CAF50"
+      secondary: "#66BB6A"
+      neutral: "neutral"
+    surfaces:
+      background: "#181818"
+      foreground: "#E8E8E8"
+      header:
+        background: "#222222"
+        foreground: "#E8E8E8"
+      footer:
+        background: "#222222"
+        foreground: "#9E9E9E"

@@ -5,6 +5,23 @@
    heavily. These rules give every section the same wide column and tighter
    vertical rhythm. Plain (unlayered) CSS wins over Tailwind's utility layer.
    ────────────────────────────────────────────────────────────────────────── */
+/* Mountain photo behind the About section, softened with a wash in the
+   page color so the text stays readable. Hugo Blox draws the photo in
+   .home-section-bg; the wash sits between it and the content. */
+#about > .home-section-bg {
+  z-index: -2;
+}
+#about::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgb(255 255 255 / 0.8);
+}
+.dark #about::before {
+  background: rgb(24 24 24 / 0.85); /* #181818 */
+}
+
 :root {
   --site-width: 72rem; /* 1152px: one content width for the whole page */
 }
@@ -220,4 +237,39 @@ code, pre, kbd, samp {
 }
 #about .md\:col-span-8 .flex.items-center.gap-4 {
   gap: 0.625rem;
+}
+
+/* ──────────────────────────────────────────────────────────────────────────
+   Streamlit app colors (.streamlit/config.toml). The theme engine builds the
+   green shades from #4CAF50; pin the ones used for text and buttons to the
+   Streamlit values. html:root / html.dark outrank the engine's :root / .dark.
+   ────────────────────────────────────────────────────────────────────────── */
+html:root {
+  --hb-primary-600-rgb: 46 125 50;   /* #2E7D32: links and buttons */
+  --hb-primary-700-rgb: 27 94 32;    /* #1B5E20: hover */
+}
+html.dark {
+  --hb-primary-400-rgb: 129 199 132; /* #81C784: links in dark mode */
+  --hb-primary-300-rgb: 165 214 167; /* #A5D6A7: hover in dark mode */
+}
+
+/* Borders: #E0E0E0 light, #333333 dark */
+html:not(.dark) .border-gray-200, html:not(.dark) .border-gray-100 {
+  border-color: #E0E0E0;
+}
+.dark .dark\:border-gray-700, .dark .dark\:border-gray-800,
+.dark .border-gray-200, .dark .border-gray-100 {
+  border-color: #333333;
+}
+
+/* Inline code: green text on the secondary background */
+:not(pre) > code {
+  color: #1B5E20;
+  background: #F7F7F7;
+  padding: 0.1em 0.3em;
+  border-radius: 0.25rem;
+}
+.dark :not(pre) > code {
+  color: #A5D6A7;
+  background: #222222;
 }

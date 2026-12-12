@@ -14,6 +14,11 @@ sections:
       education: Education
       interests: Interests
   design:
+    background:
+      image:
+        filename: background.jpg
+        size: cover
+        position: center
     name:
       size: md
     avatar:
